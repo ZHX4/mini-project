@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #0d1726;
+  background-color: #f3f7fb;
+  font-family: Manrope, 'Segoe UI', system-ui, sans-serif;
+  text-rendering: geometricPrecision;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: Fraunces, Georgia, serif;
+  text-wrap: balance;
+}
+
+p,
+li,
+span,
+label {
+  text-wrap: pretty;
+}
+
+.panel {
+  @apply rounded-2xl border border-white/60 bg-white/90 shadow-panel backdrop-blur;
+}
+
+.surface-outline {
+  outline: 1px solid rgba(18, 34, 56, 0.08);
+}

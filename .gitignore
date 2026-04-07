@@ -1,0 +1,21 @@
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Env files
+backend/.env
+frontend/.env
+backend/.local-mysql/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+*.log
+logs/
+
+#codeboarding
+.codeboarding/
